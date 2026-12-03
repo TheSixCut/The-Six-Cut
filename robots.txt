@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thesixcut.github.io/The-Six-Cut/sitemap.xml
